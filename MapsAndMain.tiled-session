@@ -1,54 +1,143 @@
 {
-    "activeFile": "level1.tmx",
+    "activeFile": "Main.tmx",
     "expandedProjectPaths": [
         "."
     ],
     "file.lastUsedOpenFilter": "Все файлы (*)",
     "fileStates": {
         "Main.tmx": {
-            "scale": 4.95,
-            "selectedLayer": 1,
+            "scale": 2,
+            "selectedLayer": 0,
             "viewCenter": {
-                "x": 120.00000000000003,
-                "y": 120
+                "x": 266,
+                "y": 295.5
             }
+        },
+        "Prev.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 8
         },
         "Preview.tsx": {
             "scaleInDock": 1,
             "scaleInEditor": 3
         },
         "level1.tmx": {
-            "scale": 4.95,
-            "selectedLayer": 1,
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
             "viewCenter": {
-                "x": 120.00000000000003,
-                "y": 120
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
             }
+        },
+        "level10.tmx": {
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
+            }
+        },
+        "level2.tmx": {
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
+            }
+        },
+        "level3.tmx": {
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
+            }
+        },
+        "level4.tmx": {
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
+            }
+        },
+        "level5.tmx": {
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
+            }
+        },
+        "level6.tmx": {
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
+            }
+        },
+        "level7.tmx": {
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
+            }
+        },
+        "level8.tmx": {
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
+            }
+        },
+        "level9.tmx": {
+            "scale": 2.7342528735632183,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
+            }
+        },
+        "Точечный рисунок.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 8
         }
     },
-    "last.imagePath": "C:/Users/User5/Downloads/kenney_tiny-town",
-    "map.height": 16,
+    "last.imagePath": "C:/Users/User5/PycharmProjects/PythonProject",
+    "map.height": 15,
     "map.lastUsedFormat": "tmx",
-    "map.tileHeight": 15,
-    "map.tileWidth": 15,
-    "map.width": 16,
+    "map.tileHeight": 29,
+    "map.tileWidth": 29,
+    "map.width": 15,
     "openFiles": [
-        "Preview.tsx",
-        "Main.tmx",
-        "level1.tmx"
+        "Prev.tsx",
+        "level1.tmx",
+        "Main.tmx"
     ],
     "project": "MapsAndMain.tiled-project",
     "recentFiles": [
-        "Preview.tsx",
+        "Prev.tsx",
+        "level1.tmx",
         "Main.tmx",
-        "level1.tmx"
+        "level2.tmx",
+        "level10.tmx",
+        "level9.tmx",
+        "level8.tmx",
+        "level7.tmx",
+        "level6.tmx",
+        "level5.tmx",
+        "level4.tmx",
+        "level3.tmx"
     ],
     "tileset.lastUsedFormat": "tsx",
     "tileset.margin": 1,
     "tileset.spacing": 1,
     "tileset.tileSize": {
-        "height": 16,
-        "width": 16
+        "height": 29,
+        "width": 29
     },
     "tileset.transparentColor": "#297aae",
     "tileset.useTransparentColor": true
