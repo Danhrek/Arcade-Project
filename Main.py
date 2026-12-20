@@ -20,6 +20,10 @@ CollideDisc = {"1": [
     [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],
 ]}
 
+bg_music = arcade.load_sound("FonMusic.mp3")
+
+arcade.play_sound(bg_music, loop=True, volume=0.2)
+
 SCREEN_WIDTH = 1000
 SCREEN_HEIGHT = 1000
 SCREEN_TITLE = "Переключение TMX карт"
@@ -75,6 +79,8 @@ class GameView(arcade.View):
         self.current_index = 0
         self.ColConnect = None
         self.summoveslev = 0
+
+        self.SlimeStepSound = arcade.load_sound("SlimeStep.ogg")
 
         # Потайловое движение
         self.grid_x = 0
@@ -267,11 +273,13 @@ class GameView(arcade.View):
                     if cell == 4:
                         self.grid_x -= 1
                         self.summoveslev += 1
+                        arcade.play_sound(self.SlimeStepSound, volume=0.2)
                         self.window.show_view(FinalView(self.summoveslev, self.current_index))
                         return
                     elif cell != 5:
                         self.grid_x -= 1
                         self.summoveslev += 1
+                        arcade.play_sound(self.SlimeStepSound, volume=0.2)
                         moved = True
                         direction = "left"
 
@@ -280,11 +288,13 @@ class GameView(arcade.View):
                     if cell == 4:
                         self.grid_x += 1
                         self.summoveslev += 1
+                        arcade.play_sound(self.SlimeStepSound, volume=0.2)
                         self.window.show_view(FinalView(self.summoveslev, self.current_index))
                         return
                     elif cell != 5:
                         self.grid_x += 1
                         self.summoveslev += 1
+                        arcade.play_sound(self.SlimeStepSound, volume=0.2)
                         moved = True
                         direction = "right"
 
@@ -293,12 +303,14 @@ class GameView(arcade.View):
                     if cell == 4:
                         self.grid_y += 1
                         self.summoveslev += 1
+                        arcade.play_sound(self.SlimeStepSound, volume=0.2)
                         self.window.show_view(FinalView(self.summoveslev, self.current_index))
                         return
                     elif cell != 5:
                         self.grid_y += 1
                         self.summoveslev += 1
                         moved = True
+                        arcade.play_sound(self.SlimeStepSound, volume=0.2)
                         direction = "up"
 
                 elif arcade.key.S in self.keys_pressed:
@@ -306,12 +318,14 @@ class GameView(arcade.View):
                     if cell == 4:
                         self.grid_y -= 1
                         self.summoveslev += 1
+                        arcade.play_sound(self.SlimeStepSound, volume=0.2)
                         self.window.show_view(FinalView(self.summoveslev, self.current_index))
                         return
                     elif cell != 5:
                         self.grid_y -= 1
                         self.summoveslev += 1
                         moved = True
+                        arcade.play_sound(self.SlimeStepSound, volume=0.2)
                         direction = "down"
 
                 if moved:
