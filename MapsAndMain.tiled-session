@@ -9,8 +9,8 @@
             "scale": 2,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 239.75,
-                "y": 217.25
+                "x": 239.5,
+                "y": 217
             }
         },
         "Prev.tsx": {
@@ -25,8 +25,8 @@
             "scale": 2.7342528735632183,
             "selectedLayer": 0,
             "viewCenter": {
-                "x": 217.42685387590382,
-                "y": 217.42685387590382
+                "x": 217.24398856566341,
+                "y": 217.24398856566336
             }
         },
         "level10.tmx": {
@@ -49,16 +49,16 @@
             "scale": 2.7342528735632183,
             "selectedLayer": 1,
             "viewCenter": {
-                "x": 217.42685387590382,
-                "y": 217.42685387590382
+                "x": 217.60971918614433,
+                "y": 217.60971918614428
             }
         },
         "level4.tmx": {
-            "scale": 2.7342528735632183,
+            "scale": 2,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": 225.65579283672437,
-                "y": 211.02656801748782
+                "x": 364.5,
+                "y": 273.5
             }
         },
         "level5.tmx": {
@@ -115,22 +115,30 @@
     "openFiles": [
         "Main.tmx",
         "level3.tmx",
-        "level4.tmx"
-    ],
-    "project": "MapsAndMain.tiled-project",
-    "recentFiles": [
-        "Main.tmx",
-        "level3.tmx",
         "level4.tmx",
-        "level2.tmx",
-        "level1.tmx",
-        "Prev.tsx",
         "level10.tmx",
         "level9.tmx",
         "level8.tmx",
         "level7.tmx",
         "level6.tmx",
-        "level5.tmx"
+        "level5.tmx",
+        "level2.tmx",
+        "level1.tmx"
+    ],
+    "project": "MapsAndMain.tiled-project",
+    "recentFiles": [
+        "Main.tmx",
+        "level3.tmx",
+        "level1.tmx",
+        "level2.tmx",
+        "level5.tmx",
+        "level6.tmx",
+        "level7.tmx",
+        "level8.tmx",
+        "level9.tmx",
+        "level10.tmx",
+        "level4.tmx",
+        "Prev.tsx"
     ],
     "tileset.lastUsedFormat": "tsx",
     "tileset.margin": 1,
