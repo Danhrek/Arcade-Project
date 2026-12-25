@@ -1,10 +1,13 @@
 {
-    "activeFile": "level4.tmx",
+    "activeFile": "level10.tmx",
     "expandedProjectPaths": [
         "."
     ],
     "file.lastUsedOpenFilter": "Все файлы (*)",
     "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
         "Main.tmx": {
             "scale": 2,
             "selectedLayer": 0,
@@ -14,7 +17,7 @@
             }
         },
         "Prev.tsx": {
-            "scaleInDock": 1,
+            "scaleInDock": 2,
             "scaleInEditor": 8
         },
         "Preview.tsx": {
@@ -30,11 +33,11 @@
             }
         },
         "level10.tmx": {
-            "scale": 2.7342528735632183,
-            "selectedLayer": 0,
+            "scale": 2,
+            "selectedLayer": 2,
             "viewCenter": {
-                "x": 217.60971918614433,
-                "y": 217.60971918614428
+                "x": 141,
+                "y": 170.5
             }
         },
         "level2.tmx": {
@@ -57,13 +60,13 @@
             "scale": 2,
             "selectedLayer": 3,
             "viewCenter": {
-                "x": 364.5,
-                "y": 273.5
+                "x": 234.5,
+                "y": 216.5
             }
         },
         "level5.tmx": {
             "scale": 2.7342528735632183,
-            "selectedLayer": 0,
+            "selectedLayer": 3,
             "viewCenter": {
                 "x": 217.60971918614433,
                 "y": 217.60971918614428
@@ -71,7 +74,7 @@
         },
         "level6.tmx": {
             "scale": 2.7342528735632183,
-            "selectedLayer": 0,
+            "selectedLayer": -1,
             "viewCenter": {
                 "x": 217.60971918614433,
                 "y": 217.60971918614428
@@ -79,23 +82,23 @@
         },
         "level7.tmx": {
             "scale": 2.7342528735632183,
-            "selectedLayer": 0,
+            "selectedLayer": 3,
             "viewCenter": {
-                "x": 217.60971918614433,
-                "y": 217.60971918614428
+                "x": 217.42685387590382,
+                "y": 217.42685387590382
             }
         },
         "level8.tmx": {
             "scale": 2.7342528735632183,
-            "selectedLayer": 0,
+            "selectedLayer": 1,
             "viewCenter": {
-                "x": 217.60971918614433,
-                "y": 217.60971918614428
+                "x": 233.884731797545,
+                "y": 217.42685387590382
             }
         },
         "level9.tmx": {
             "scale": 2.7342528735632183,
-            "selectedLayer": 0,
+            "selectedLayer": 1,
             "viewCenter": {
                 "x": 217.60971918614433,
                 "y": 217.60971918614428
@@ -106,6 +109,7 @@
             "scaleInEditor": 8
         }
     },
+    "last.externalTilesetPath": "C:/Users/User5/PycharmProjects/PythonProject",
     "last.imagePath": "C:/Users/User5/PycharmProjects/PythonProject",
     "map.height": 15,
     "map.lastUsedFormat": "tmx",
@@ -113,32 +117,24 @@
     "map.tileWidth": 29,
     "map.width": 15,
     "openFiles": [
-        "Main.tmx",
-        "level3.tmx",
-        "level4.tmx",
-        "level10.tmx",
-        "level9.tmx",
         "level8.tmx",
         "level7.tmx",
-        "level6.tmx",
-        "level5.tmx",
-        "level2.tmx",
-        "level1.tmx"
+        "level10.tmx"
     ],
     "project": "MapsAndMain.tiled-project",
     "recentFiles": [
-        "Main.tmx",
-        "level3.tmx",
-        "level1.tmx",
-        "level2.tmx",
-        "level5.tmx",
-        "level6.tmx",
-        "level7.tmx",
         "level8.tmx",
-        "level9.tmx",
+        "level7.tmx",
         "level10.tmx",
+        "Prev.tsx",
+        "level9.tmx",
+        "level6.tmx",
+        "level5.tmx",
         "level4.tmx",
-        "Prev.tsx"
+        "level3.tmx",
+        "level2.tmx",
+        "level1.tmx",
+        "Main.tmx"
     ],
     "tileset.lastUsedFormat": "tsx",
     "tileset.margin": 1,
