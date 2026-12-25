@@ -2,8 +2,7 @@ import arcade
 import arcade.gui
 from arcade.camera import Camera2D
 
-bg_music = arcade.load_sound("FonMusic.mp3")
-arcade.play_sound(bg_music, loop=True, volume=0.2)
+
 
 SCREEN_WIDTH = 1000
 SCREEN_HEIGHT = 1000
@@ -29,7 +28,6 @@ SPAWN_POINTS = {
     3: (1, 1),
     4: (1, 7),
 }
-
 
 class FinalView(arcade.View):
     def __init__(self, moves, current_index):
@@ -76,6 +74,9 @@ class GameView(arcade.View):
         self.current_index = 0
         self.summoveslev = 0
         self.KolMoney = 0
+
+        bg_music = arcade.load_sound("FonMusic.mp3")
+        arcade.play_sound(bg_music, loop=True, volume=0.2)
 
         self.SlimeStepSound = arcade.load_sound("SlimeStep.ogg")
 
